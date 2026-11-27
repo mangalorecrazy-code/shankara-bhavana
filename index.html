@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10100f">
+<meta name="description" content="Explore Shri Shankara Bhavana, Yeyyadi, Mangaluru.">
+<title>Shri Shankara Bhavana | Premium Vegetarian Dining</title>
+<link rel="icon" type="image/png" href="./image.png">
+<link rel="shortcut icon" type="image/png" href="./image.png">
+<link rel="apple-touch-icon" href="./image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Serif+Kannada:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--black:#10100f;--black2:#191815;--gold:#d8b574;--gold2:#f0d7a5;--cream:#f6f2e9;--white:#fffdf8;--ink:#24221d;--muted:#77746d;--line:#e2dbce;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--shadow:0 25px 65px #00000016}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.7;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+::selection{background:var(--gold);color:var(--black)}
+.container{width:min(1410px,calc(100% - 100px));margin:auto}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.15}
+h2{font-size:clamp(40px,5vw,70px);letter-spacing:-1.5px}
+h1 em,h2 em{color:#b18a49;font-weight:400}
+p{color:var(--muted)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.eyebrow{display:flex;align-items:center;gap:12px;color:#a17b40;font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+.eyebrow:before{content:"";width:27px;height:1px;background:currentColor;flex-shrink:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:15px 25px;border:1px solid transparent;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;transition:.3s}
+.btn:hover{transform:translateY(-3px)}
+.btn-gold{background:var(--gold);color:#17140e}
+.btn-gold:hover{background:var(--gold2);box-shadow:0 10px 28px #d8b57425}
+.btn-outline{border-color:#ffffff45;color:white;background:transparent}
+.btn-outline:hover{background:var(--gold2);color:var(--black);border-color:var(--gold2)}
+.btn-dark{background:var(--black);color:white}
+.btn-dark:hover{background:#332b1e}
+.btn-light{background:white;border-color:var(--line);color:var(--black)}
+.text-link{display:inline-flex;gap:10px;align-items:center;border-bottom:1px solid var(--gold);padding-bottom:6px;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.text-link span{transition:transform .2s}
+.text-link:hover span{transform:translateX(5px)}
+.section{padding:100px 0}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:45px}
+.section-heading>div{max-width:720px}
+.section-heading h2{margin-top:17px}
+.section-heading>p{max-width:390px;font-size:12px;line-height:2.1}
+.top-strip{background:#0b0b0a;color:#c7bda8;text-align:center;padding:8px 12px;font-size:9px;letter-spacing:2px;text-transform:uppercase}
+.top-strip span{color:var(--gold);padding:0 10px}
+header{height:94px;position:sticky;top:0;z-index:100;background:#10100ff5;border-bottom:1px solid #d8b57425;backdrop-filter:blur(18px)}
+.navbar{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:14px;flex-shrink:0}
+.brand-emblem{width:45px;height:45px;flex-shrink:0;border:1px solid var(--gold);display:grid;place-items:center;position:relative;background:var(--black);overflow:hidden}
+.brand-emblem img{display:block;width:100%;height:100%;padding:5px;object-fit:contain;position:relative;z-index:1}
+.brand-emblem:after{content:"";position:absolute;inset:4px;border:1px solid #d8b57450;pointer-events:none;z-index:2}
+.brand-name{font-family:var(--serif);font-size:20px;color:#f7efdf;line-height:1.2;white-space:nowrap}
+.brand-caption{font-size:8px;letter-spacing:2.7px;text-transform:uppercase;color:#b8ad98;margin-top:5px}
+.nav-links{display:flex;align-items:center;gap:25px}
+.nav-links a{position:relative;color:#d0cbc1;font-size:11px;white-space:nowrap;transition:color .2s}
+.nav-links a:after{content:"";position:absolute;left:0;right:100%;bottom:-9px;height:1px;background:var(--gold);transition:right .25s}
+.nav-links a:hover,.nav-links a.active{color:var(--gold2)}
+.nav-links a:hover:after,.nav-links a.active:after{right:0}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.bag-button{background:#1a1916;border:1px solid #ffffff20;padding:12px 15px;color:#f5eee0;font-size:11px;white-space:nowrap}
+.bag-count{display:inline-grid;place-items:center;width:20px;height:20px;margin-left:4px;background:var(--gold);color:var(--black);border-radius:50%;font-size:10px}
+.menu-toggle{display:none;background:none;border:0;color:var(--gold2);font-size:27px}
+.page{display:none;animation:pageEnter .4s ease both}
+.page.active{display:block}
+@keyframes pageEnter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--black);color:white}
+.hero:before{content:"";position:absolute;z-index:-1;inset:0;background-image:linear-gradient(90deg,rgba(12,12,11,.97),rgba(12,12,11,.88) 29%,rgba(12,12,11,.66) 49%,rgba(12,12,11,.13)),linear-gradient(0deg,rgba(12,12,11,.63),transparent 45%),url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2400&q=90");background-size:cover;background-position:center;animation:heroImage 1.2s ease both}
+@keyframes heroImage{from{transform:scale(1.04);opacity:.65}to{transform:scale(1);opacity:1}}
+.hero-grid{min-height:760px;display:flex;align-items:center;padding:70px 0 65px;position:relative}
+.hero-copy{width:min(850px,75%);animation:heroText .9s .1s both}
+@keyframes heroText{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.hero-copy .eyebrow{color:var(--gold);letter-spacing:4px}
+.hero-copy .eyebrow:before{display:none}
+.kannada{font-family:"Noto Serif Kannada",serif;font-size:13px;letter-spacing:2px;color:var(--gold2);margin-top:25px}
+.hero h1{font-size:clamp(75px,9vw,132px);line-height:.94;letter-spacing:-4px;margin:20px 0 30px;max-width:900px;color:#fff9ed}
+.hero h1 em{display:block;color:#e1ba76;font-style:italic}
+.hero-copy>p{max-width:530px;color:#d0ccc3;font-size:13px;line-height:2.1}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-signature{margin-top:48px;color:var(--gold);font-size:9px;letter-spacing:3px;text-transform:uppercase}
+.hero-details{display:flex;flex-wrap:wrap;gap:35px;margin-top:30px;padding-top:22px;border-top:1px solid #ffffff25}
+.hero-details strong{display:block;color:#f5e4c2;font-family:var(--serif);font-size:19px;font-weight:400}
+.hero-details span{display:block;color:#c7c0b4;font-size:9px;letter-spacing:1px}
+.marquee{overflow:hidden;background:#e8ddc7;color:#292319;white-space:nowrap;padding:18px 0;border-bottom:1px solid #d5c4a1}
+.marquee-track{display:flex;width:max-content;animation:marquee 35s linear infinite}
+.marquee-track span{font-family:var(--serif);font-size:18px;padding:0 27px}
+.marquee-track b{font-weight:400;color:#a17b40;margin-left:25px}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.intro-grid{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:90px}
+.intro-visual{height:500px;position:relative;margin:0 24px 24px 0}
+.intro-visual img{position:relative;z-index:1;filter:saturate(.88)}
+.intro-visual:after{content:"";position:absolute;inset:23px -24px -24px 23px;border:1px solid #b18a49}
+.intro-seal{position:absolute;z-index:2;right:-30px;bottom:-20px;background:var(--black);color:var(--gold2);border:5px solid var(--cream);width:125px;height:125px;border-radius:50%;display:grid;place-items:center;text-align:center;font-family:var(--serif);font-size:17px;line-height:1.35}
+.intro-copy h2{margin:20px 0 25px}
+.intro-copy>p{font-size:13px;line-height:2.15;margin-bottom:16px}
+.intro-signature{display:flex;align-items:center;gap:13px;margin-top:28px}
+.intro-signature i{width:42px;height:1px;background:#b18a49}
+.intro-signature span{font-family:var(--serif);font-size:17px}
+.featured{background:#eeeadf}
+.food-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.food-card{background:var(--white);border:1px solid #ded7c9;overflow:hidden;transition:transform .35s,box-shadow .35s,border-color .35s;min-width:0}
+.food-card:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:#c5a56a}
+.food-photo{width:100%;height:var(--dish-image-height,220px);overflow:hidden;position:relative;background:#ded5c5}
+
+/* UPDATED FOOD IMAGE SIZE: show the full image without cropping */
+.food-photo img{display:block;width:100%;height:100%;object-fit:contain;background:#ded5c5;transition:transform .75s;filter:saturate(.92)}
+.food-card:hover .food-photo img{transform:scale(1.07)}
+.food-tag{position:absolute;top:12px;left:12px;background:#151511ed;color:#e8cc94;padding:7px 10px;font-size:8px;letter-spacing:1.4px;text-transform:uppercase}
+.food-content{padding:20px}
+.food-content h3{font-size:21px;margin-bottom:8px;color:#28231b}
+.food-content p{font-size:11px;line-height:1.9;min-height:40px}
+.food-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:14px;margin-top:15px}
+.food-price{font-size:12px;font-weight:700;color:#795b2f}
+.add-button{height:35px;width:35px;flex-shrink:0;border:1px solid #cdbb99;background:transparent;color:var(--black);font-size:21px;transition:.2s}
+.add-button:hover{background:var(--black);color:var(--gold2);border-color:var(--black)}
+.center-action{text-align:center;margin-top:38px}
+.experience-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.experience-card{padding:35px 30px;background:var(--white);border:1px solid var(--line);transition:transform .3s,border-color .3s,box-shadow .3s}
+.experience-card:hover{border-color:#c5a56a;transform:translateY(-6px);box-shadow:var(--shadow)}
+.experience-symbol{width:49px;height:49px;border:1px solid #d6bd8d;display:grid;place-items:center;color:#9a743b;font-size:21px;margin-bottom:23px}
+.experience-card h3{font-size:25px;margin-bottom:12px}
+.experience-card p{font-size:12px;line-height:2.05}
+.invitation{background:#11110f;color:white;position:relative;overflow:hidden}
+.invitation:after{content:"";position:absolute;width:500px;height:500px;right:-180px;top:-280px;border:1px solid #ffffff12;border-radius:50%;box-shadow:0 0 0 60px #ffffff03,0 0 0 120px #ffffff02}
+.invitation-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr .8fr;align-items:center;gap:80px}
+.invitation h2{margin:20px 0 24px;color:#fff8e9}
+.invitation p{font-size:13px;line-height:2.1;color:#c7c2b8;max-width:490px}
+.invitation-photo{height:350px;border:1px solid #d8b57475;overflow:hidden}
+.invitation-photo img{transition:transform .7s;filter:brightness(.9)}
+.invitation-photo:hover img{transform:scale(1.05)}
+.page-hero{background:radial-gradient(ellipse at 90% 15%,#3a3020 0%,transparent 40%),linear-gradient(115deg,#10100f,#1a1813);color:white;padding:85px 0 95px;position:relative;overflow:hidden;border-bottom:1px solid #d8b57425}
+.page-hero:after{content:"";position:absolute;right:-100px;top:-280px;width:550px;height:550px;border:1px solid #ffffff12;border-radius:50%;box-shadow:0 0 0 60px #ffffff03,0 0 0 120px #ffffff02}
+.page-hero .container{position:relative;z-index:1}
+.breadcrumb{font-size:9px;letter-spacing:1.7px;color:#bdb4a3;text-transform:uppercase}
+.breadcrumb span{color:var(--gold2)}
+.page-hero .eyebrow{margin-top:24px;color:var(--gold)}
+.page-hero h1{font-size:clamp(54px,7vw,91px);letter-spacing:-2.5px;margin:25px 0;line-height:1.02}
+.page-hero h1 em{color:#e2bf7d}
+.page-hero p{max-width:650px;color:#cbc5b9;font-size:13px;line-height:2.1}
+.menu-toolbar{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:24px}
+.search-wrap{position:relative;flex:1;max-width:420px}
+.search-wrap input{width:100%;background:white;border:1px solid var(--line);padding:15px 16px 15px 44px;outline:none;font-size:12px}
+.search-wrap input:focus{border-color:#b18a49;box-shadow:0 0 0 3px #c5a56a14}
+.search-icon{position:absolute;left:15px;top:9px;color:#827a6b;font-size:20px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+.filter{border:1px solid #dcd4c5;background:transparent;padding:10px 15px;border-radius:30px;color:#4c473d;font-size:10px;transition:.2s}
+.filter:hover,.filter.active{background:#171713;color:#f3d69b;border-color:#171713}
+.no-results{display:none;text-align:center;padding:45px;color:var(--muted)}
+.disclaimer{font-size:10px;line-height:1.9;color:#827c70;margin-top:25px}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center}
+.story-photo{height:500px;position:relative;margin:0 20px 20px 0}
+.story-photo:after{content:"";position:absolute;inset:18px -20px -20px 18px;border:1px solid #b18a49;z-index:0}
+.story-photo img{position:relative;z-index:1}
+.story-copy h2{margin:20px 0 23px}
+.story-copy>p{font-size:13px;line-height:2.1;margin:14px 0}
+.value-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:30px}
+.value{border-top:1px solid var(--line);padding-top:14px}
+.value strong{display:block;font-family:var(--serif);font-size:19px;font-weight:400;color:#31281b}
+.value span{font-size:10px;color:var(--muted)}
+.gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:250px 250px;gap:14px}
+.gallery-item{position:relative;overflow:hidden;background:#ded6c8}
+.gallery-item:first-child{grid-row:span 2}
+.gallery-item:last-child{grid-column:span 2}
+.gallery-item img{transition:transform .7s}
+.gallery-item:hover img{transform:scale(1.06)}
+.gallery-item:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#10100fc9)}
+.gallery-item span{position:absolute;z-index:1;bottom:15px;left:18px;color:white;font-family:var(--serif);font-size:21px}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.review-card{padding:30px;background:white;border:1px solid var(--line);transition:transform .3s,border-color .3s}
+.review-card:hover{transform:translateY(-5px);border-color:#c5a56a}
+.stars{color:#b18a49;letter-spacing:3px;font-size:14px}
+.review-card blockquote{font-family:var(--serif);font-size:21px;line-height:1.55;margin:18px 0;color:#30271c}
+.review-card p{font-size:11px;line-height:1.9}
+.review-card small{display:block;margin-top:20px;color:var(--muted);font-size:10px}
+.review-note{font-size:10px;line-height:1.9;margin-top:22px}
+.visit-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:25px}
+.contact-panel{background:radial-gradient(ellipse at 100% 0%,#3b3020 0%,transparent 50%),#11110f;color:white;padding:35px;border:1px solid #d8b57435}
+.contact-panel h2{font-size:37px;margin:18px 0 23px;color:#fff8e9}
+.contact-panel>p{font-size:12px;line-height:2;color:#c7c2b8}
+.contact-row{display:flex;gap:13px;border-bottom:1px solid #ffffff22;padding:17px 0}
+.contact-icon{width:25px;color:var(--gold2);font-size:18px}
+.contact-row strong{display:block;font-size:11px;margin-bottom:4px}
+.contact-row span{font-size:11px;color:#c7c2b8}
+.map-frame{width:100%;height:100%;min-height:440px;border:1px solid #ddd3c1;background:#e5e2d8}
+.visit-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}
+.visit-fact{padding:20px;background:white;border:1px solid var(--line)}
+.visit-fact strong{display:block;color:#795b2f;font-family:var(--serif);font-weight:400;font-size:19px}
+.visit-fact span{font-size:10px;color:var(--muted)}
+.enquiry-grid{display:grid;grid-template-columns:1fr .85fr;gap:28px;align-items:start}
+.form-panel,.basket-panel{background:white;border:1px solid var(--line);padding:30px}
+.form-panel h2,.basket-panel h2{font-size:35px;margin:17px 0 12px}
+.form-panel>p,.basket-panel>p{font-size:12px;line-height:1.9}
+.field{margin-top:17px}
+.field label{display:block;color:#30291d;font-size:10px;font-weight:700;margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;padding:14px;border:1px solid #ded7ca;background:#faf8f2;outline:none;border-radius:0;font-size:12px}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#b18a49;box-shadow:0 0 0 3px #c5a56a12}
+.field textarea{min-height:100px;resize:vertical}
+.basket-items{margin:18px 0}
+.basket-line{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:13px 0;font-size:11px}
+.basket-line button{display:block;margin-top:4px;background:none;border:0;color:#a94d3f;font-size:10px}
+.basket-total{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px;margin-top:10px;color:#30271c;font-size:13px;font-weight:700}
+.empty-basket{text-align:center;padding:25px 0;font-size:12px;color:var(--muted)}
+.basket-hint{font-size:10px!important;margin-top:15px}
+footer{background:#0c0c0b;color:white;padding:72px 0 24px;border-top:1px solid #d8b57425}
+.footer-grid{display:grid;grid-template-columns:1.3fr .7fr .8fr 1fr;gap:35px;padding-bottom:43px}
+.footer-brand .brand-name{color:#f5ead6;font-size:21px}
+.footer-brand .brand-caption{color:#b6a88e}
+.footer-brand p{max-width:290px;font-size:11px;line-height:2;margin-top:18px;color:#aaa397}
+.footer-col h4{color:#dfbd7c;font-family:var(--sans);font-size:10px;text-transform:uppercase;letter-spacing:2px;margin-bottom:18px}
+.footer-links{display:grid;gap:11px}
+.footer-links a,.footer-links span{font-size:11px;color:#c5bfb3;transition:.2s}
+.footer-links a:hover{color:#f0d7a5;transform:translateX(3px)}
+.footer-bottom{display:flex;justify-content:space-between;gap:15px;border-top:1px solid #ffffff20;padding-top:20px;color:#918b80;font-size:9px}
+.footer-bottom a{color:#e2c181}
+.backdrop{position:fixed;inset:0;background:#0000009c;z-index:200;opacity:0;visibility:hidden;transition:.3s}
+.backdrop.open{opacity:1;visibility:visible}
+.drawer{position:fixed;z-index:201;right:0;top:0;bottom:0;width:min(430px,100%);background:var(--cream);padding:26px;display:flex;flex-direction:column;transform:translateX(105%);transition:transform .35s}
+.drawer.open{transform:translateX(0)}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:20px}
+.drawer-head h3{font-size:29px}
+.close-drawer{width:38px;height:38px;border:1px solid var(--line);background:white;color:var(--black);font-size:21px}
+.drawer-items{flex:1;overflow:auto;padding:15px 0}
+.drawer-footer{border-top:1px solid var(--line);padding-top:17px}
+.toast{position:fixed;z-index:300;bottom:24px;left:50%;transform:translate(-50%,20px);background:#171713;border:1px solid #d8b57455;color:#f6e5c3;padding:13px 19px;font-size:11px;opacity:0;pointer-events:none;transition:.3s;max-width:90%;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{position:fixed;right:22px;bottom:22px;z-index:90;width:42px;height:42px;border:0;background:var(--gold);color:var(--black);font-size:20px;opacity:0;pointer-events:none;transition:.25s}
+.back-top.show{opacity:1;pointer-events:auto}
+.mobile-bottom{display:none}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.contact-panel{background:radial-gradient(ellipse at 100% 0%,#3b3020 0%,transparent 50%),#11110f;color:white;padding:35px;border:1px solid #d8b57435}
+.contact-panel h2{font-size:37px;margin:18px 0 23px;color:#fff8e9}
+.contact-panel>p{font-size:12px;line-height:2;color:#c7c2b8}
+.contact-row{display:flex;gap:13px;border-bottom:1px solid #ffffff22;padding:17px 0}
+.contact-icon{width:25px;color:var(--gold2);font-size:18px}
+.contact-row strong{display:block;font-size:11px;margin-bottom:4px}
+.contact-row span{font-size:11px;color:#c7c2b8}
+.map-frame{width:100%;height:100%;min-height:440px;border:1px solid #ddd3c1;background:#e5e2d8}
+.visit-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}
+.visit-fact{padding:20px;background:white;border:1px solid var(--line)}
+.visit-fact strong{display:block;color:#795b2f;font-family:var(--serif);font-weight:400;font-size:19px}
+.visit-fact span{font-size:10px;color:var(--muted)}
+.enquiry-grid{display:grid;grid-template-columns:1fr .85fr;gap:28px;align-items:start}
+.form-panel,.basket-panel{background:white;border:1px solid var(--line);padding:30px}
+.form-panel h2,.basket-panel h2{font-size:35px;margin:17px 0 12px}
+.form-panel>p,.basket-panel>p{font-size:12px;line-height:1.9}
+.field{margin-top:17px}
+.field label{display:block;color:#30291d;font-size:10px;font-weight:700;margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;padding:14px;border:1px solid #ded7ca;background:#faf8f2;outline:none;border-radius:0;font-size:12px}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#b18a49;box-shadow:0 0 0 3px #c5a56a12}
+.field textarea{min-height:100px;resize:vertical}
+.basket-items{margin:18px 0}
+.basket-line{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:13px 0;font-size:11px}
+.basket-line button{display:block;margin-top:4px;background:none;border:0;color:#a94d3f;font-size:10px}
+.basket-total{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px;margin-top:10px;color:#30271c;font-size:13px;font-weight:700}
+.empty-basket{text-align:center;padding:25px 0;font-size:12px;color:var(--muted)}
+.basket-hint{font-size:10px!important;margin-top:15px}
+footer{background:#0c0c0b;color:white;padding:72px 0 24px;border-top:1px solid #d8b57425}
+.footer-grid{display:grid;grid-template-columns:1.3fr .7fr .8fr 1fr;gap:35px;padding-bottom:43px}
+.footer-brand .brand-name{color:#f5ead6;font-size:21px}
+.footer-brand .brand-caption{color:#b6a88e}
+.footer-brand p{max-width:290px;font-size:11px;line-height:2;margin-top:18px;color:#aaa397}
+.footer-col h4{color:#dfbd7c;font-family:var(--sans);font-size:10px;text-transform:uppercase;letter-spacing:2px;margin-bottom:18px}
+.footer-links{display:grid;gap:11px}
+.footer-links a,.footer-links span{font-size:11px;color:#c5bfb3;transition:.2s}
+.footer-links a:hover{color:#f0d7a5;transform:translateX(3px)}
+.footer-bottom{display:flex;justify-content:space-between;gap:15px;border-top:1px solid #ffffff20;padding-top:20px;color:#918b80;font-size:9px}
+.footer-bottom a{color:#e2c181}
+.backdrop{position:fixed;inset:0;background:#0000009c;z-index:200;opacity:0;visibility:hidden;transition:.3s}
+.backdrop.open{opacity:1;visibility:visible}
+.drawer{position:fixed;z-index:201;right:0;top:0;bottom:0;width:min(430px,100%);background:var(--cream);padding:26px;display:flex;flex-direction:column;transform:translateX(105%);transition:transform .35s}
+.drawer.open{transform:translateX(0)}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:20px}
+.drawer-head h3{font-size:29px}
+.close-drawer{width:38px;height:38px;border:1px solid var(--line);background:white;color:var(--black);font-size:21px}
+.drawer-items{flex:1;overflow:auto;padding:15px 0}
+.drawer-footer{border-top:1px solid var(--line);padding-top:17px}
+.toast{position:fixed;z-index:300;bottom:24px;left:50%;transform:translate(-50%,20px);background:#171713;border:1px solid #d8b57455;color:#f6e5c3;padding:13px 19px;font-size:11px;opacity:0;pointer-events:none;transition:.3s;max-width:90%;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{position:fixed;right:22px;bottom:22px;z-index:90;width:42px;height:42px;border:0;background:var(--gold);color:var(--black);font-size:20px;opacity:0;pointer-events:none;transition:.25s}
+.back-top.show{opacity:1;pointer-events:auto}
+.mobile-bottom{display:none}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:1200px){.container{width:calc(100% - 60px)}.nav-links{gap:15px}.nav-links a{font-size:10px}.brand-name{font-size:17px}.nav-actions>.btn{display:none}.hero h1{font-size:clamp(72px,9vw,112px)}.food-photo{height:var(--dish-image-height,195px)}}
+@media(max-width:1000px){.nav-links{display:none;position:absolute;top:94px;left:0;right:0;background:#10100f;padding:25px 35px 35px;border-bottom:1px solid #d8b57435}.nav-links.open{display:grid;gap:0}.nav-links a{padding:15px 0;border-bottom:1px solid #ffffff16;font-size:12px}.nav-links a:after{display:none}.menu-toggle{display:block}.hero-grid{min-height:690px}.hero-copy{width:85%}.intro-grid,.story-grid{gap:55px}.food-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.food-photo{height:var(--dish-image-height,240px)}.visit-grid{grid-template-columns:1fr}.map-frame{min-height:350px}.footer-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.container{width:calc(100% - 36px)}header{height:76px}.nav-links{top:76px}.brand{gap:9px}.brand-emblem{width:37px;height:37px}.brand-name{font-size:14px}.brand-caption{font-size:7px;letter-spacing:1.4px}.bag-button{padding:9px 10px;font-size:10px}.nav-actions{gap:10px}.hero:before{background-image:linear-gradient(90deg,rgba(12,12,11,.93),rgba(12,12,11,.76)),linear-gradient(0deg,rgba(12,12,11,.6),transparent 45%),url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=85");background-position:center}.hero-grid{min-height:0;padding:85px 0 65px}.hero-copy{width:100%}.hero-copy .eyebrow{font-size:8px;letter-spacing:2.5px}.hero h1{font-size:clamp(57px,12vw,83px);letter-spacing:-2.5px;margin:23px 0}.hero-copy>p{font-size:12px}.hero-actions{gap:9px}.hero-actions .btn{min-height:47px;padding:12px 14px;font-size:8px;letter-spacing:1px}.hero-signature{font-size:8px;letter-spacing:2px;margin-top:32px}.hero-details{gap:20px;margin-top:25px}.hero-details strong{font-size:16px}.hero-details span{font-size:8px}.section{padding:70px 0}.section-heading{display:block;margin-bottom:32px}.section-heading>p{margin-top:17px}h2{font-size:42px}.intro-grid,.story-grid,.invitation-grid,.enquiry-grid{grid-template-columns:1fr;gap:50px}.intro-visual{height:340px;margin-right:18px}.intro-seal{width:100px;height:100px;font-size:14px;right:-17px}.food-grid,.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.food-photo{height:var(--dish-image-height,160px)}.food-content{padding:13px}.food-content h3{font-size:17px;line-height:1.35}.food-content p{font-size:10px;min-height:48px}.food-bottom{gap:5px}.food-price{font-size:10px}.add-button{height:31px;width:31px}.experience-grid,.review-grid{grid-template-columns:1fr}.experience-card{padding:26px 23px}.invitation-grid{gap:35px}.invitation-photo{height:270px}.page-hero{padding:62px 0 68px}.page-hero h1{font-size:50px;letter-spacing:-1.5px}.page-hero p{font-size:12px}.menu-toolbar{align-items:stretch}.search-wrap{max-width:none;flex-basis:100%}.filters{gap:7px}.filter{padding:9px 12px;font-size:9px}.story-photo{height:330px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 150px 150px;gap:9px}.gallery-item:first-child{grid-row:span 1}.gallery-item:last-child{grid-column:span 2}.gallery-item span{font-size:15px;left:11px;bottom:9px}.visit-facts{grid-template-columns:1fr}.contact-panel{padding:25px}.form-panel,.basket-panel{padding:21px}.form-panel h2,.basket-panel h2{font-size:30px}.footer-grid{grid-template-columns:1fr;gap:28px}.footer-bottom{flex-direction:column}.mobile-bottom{position:fixed;bottom:0;left:0;right:0;z-index:120;background:#11110f;border-top:1px solid #d8b57445;padding:8px 6px calc(8px + env(safe-area-inset-bottom));display:flex;justify-content:space-around;box-shadow:0 -5px 22px #00000016}.mobile-bottom button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:2px;color:#e7d8ba;font-size:9px}.mobile-bottom b{font-size:18px;font-weight:400}.back-top{bottom:76px;right:12px}.toast{bottom:75px}footer{padding-bottom:95px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="top-strip">PURE VEGETARIAN <span>✦</span> YEYYADI, MANGALURU <span>✦</span> DAILY · 7 AM – 10:30 PM</div>
+<header><div class="container navbar">
+<a class="brand" href="#home" data-page="home" aria-label="Shri Shankara Bhavana home"><div class="brand-emblem"><img src="./image.png" alt="Shri Shankara Bhavana logo"></div><div><div class="brand-name">Shri Shankara Bhavana</div><div class="brand-caption">ಶ್ರೀ ಶಂಕರ ಭವನ · Vegetarian Dining</div></div></a>
+<nav class="nav-links" id="navLinks" aria-label="Main navigation">
+<a href="#home" data-page="home" class="active">Home</a><a href="#menu" data-page="menu">Menu</a><a href="#story" data-page="story">Our Story</a><a href="#gallery" data-page="gallery">Gallery</a><a href="#experience" data-page="experience">Experience</a><a href="#reviews" data-page="reviews">Reviews</a><a href="#visit" data-page="visit">Contact</a>
+</nav>
+<div class="nav-actions"><button class="bag-button" id="openCart" type="button">Cart <span class="bag-count" id="bagCount">0</span></button><a class="btn btn-gold" href="#menu" data-page="menu">Explore Menu ↗</a><button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button></div>
+</div></header>
+<main>
+<section class="page active" id="page-home" data-view="home">
+<section class="hero"><div class="container hero-grid"><div class="hero-copy">
+<div class="eyebrow">An elevated vegetarian dining experience</div><div class="kannada">ಶ್ರೀ ಶಂಕರ ಭವನ</div><h1>Tradition on<br>every <em>plate.</em></h1>
+<p>Discover vegetarian favourites at Shri Shankara Bhavana, Yeyyadi. Familiar flavours, a welcoming atmosphere and a menu inspired by much-loved Indian cuisine.</p>
+<div class="hero-actions"><a class="btn btn-gold" href="#menu" data-page="menu">Explore Our Menu ↗</a><a class="btn btn-outline" href="#story" data-page="story">Discover Our Story</a></div>
+<div class="hero-signature">Crafted with care · Served with warmth</div>
+<div class="hero-details"><div><strong>Pure Veg</strong><span>Vegetarian dining</span></div><div><strong>Yeyyadi</strong><span>Mangaluru, Karnataka</span></div><div><strong>7 AM – 10:30 PM*</strong><span>Check current hours</span></div></div>
+</div></div></section>
+<div class="marquee"><div class="marquee-track"><span>South Indian Favourites <b>✦</b></span><span>Comforting Meals <b>✦</b></span><span>Vegetarian Delights <b>✦</b></span><span>A Taste of Tradition <b>✦</b></span><span>South Indian Favourites <b>✦</b></span><span>Comforting Meals <b>✦</b></span><span>Vegetarian Delights <b>✦</b></span><span>A Taste of Tradition <b>✦</b></span></div></div>
+<section class="section"><div class="container intro-grid">
+<div class="intro-visual reveal"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=90" alt="Illustrative Indian meal" loading="lazy"><div class="intro-seal">A taste of<br>tradition</div></div>
+<div class="intro-copy reveal"><div class="eyebrow">Welcome to Shri Shankara Bhavana</div><h2>Good food.<br><em>Good moments.</em></h2><p>Set in Yeyyadi, Mangaluru, Shri Shankara Bhavana is a destination for those looking to explore vegetarian dining and familiar Indian favourites.</p><p>From South Indian breakfast choices to satisfying meals, discover menu highlights and plan your next visit.</p><a class="text-link" href="#story" data-page="story">Discover our story <span>↗</span></a><div class="intro-signature"><i></i><span>Simple pleasures, memorable moments.</span></div></div>
+</div></section>
+<section class="section featured"><div class="container"><div class="section-heading"><div><div class="eyebrow">Selected favourites</div><h2>A few <em>classics.</em></h2></div><p>Explore sample menu highlights. Contact the restaurant to confirm current dishes, availability and prices.</p></div><div class="food-grid" id="featuredGrid"></div><div class="center-action"><a class="btn btn-dark" href="#menu" data-page="menu">Explore the Full Menu ↗</a></div></div></section>
+<section class="section"><div class="container"><div class="section-heading"><div><div class="eyebrow">Made for every occasion</div><h2>Find your <em>moment.</em></h2></div><p>Whether you're stopping by for breakfast or meeting family over a meal, explore the possibilities.</p></div><div class="experience-grid">
+<article class="experience-card reveal"><div class="experience-symbol">✧</div><h3>Morning Rituals</h3><p>Explore familiar South Indian breakfast favourites and start your day with a comforting meal.</p></article>
+<article class="experience-card reveal"><div class="experience-symbol">◇</div><h3>Everyday Dining</h3><p>Discover vegetarian dishes and meal options for lunch, dinner and everyday outings.</p></article>
+<article class="experience-card reveal"><div class="experience-symbol">♡</div><h3>Time Together</h3><p>Planning a family visit? Contact the restaurant to discuss current arrangements and availability.</p></article>
+</div></div></section>
+<section class="section invitation"><div class="container invitation-grid"><div class="reveal"><div class="eyebrow">Your next visit starts here</div><h2>Come for the food.<br><em>Stay for the moment.</em></h2><p>Find Shri Shankara Bhavana in Yeyyadi, Mangaluru. Check directions, call ahead or explore the menu before you arrive.</p><div class="hero-actions"><a class="btn btn-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Shri+Shankara+Bhavana%2C+Yeyyadi%2C+Mangaluru">Get Directions ↗</a><a class="btn btn-outline" href="#visit" data-page="visit">Contact Us</a></div></div><div class="invitation-photo reveal"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1000&q=90" alt="Illustrative Indian snack" loading="lazy"></div></div></section>
+</section>
+<section class="page" id="page-menu" data-view="menu">
+<div class="page-hero"><div class="container"><div class="breadcrumb">Home / <span>Our Menu</span></div><div class="eyebrow">A collection of favourites</div><h1>Discover the<br><em>menu.</em></h1><p>Search dishes, explore categories and add items to your demo basket. Sample prices are illustrative and are not official restaurant prices.</p></div></div>
+<section class="section"><div class="container">
+<div class="menu-toolbar"><div><div class="eyebrow">Find your favourite</div></div><div class="search-wrap"><span class="search-icon">⌕</span><input type="search" id="menuSearch" placeholder="Search dosa, coffee, biryani..." aria-label="Search dishes"></div></div>
+<div class="filters" id="filters"></div><div class="food-grid menu-grid" id="menuGrid"></div><div class="no-results" id="noResults">No dishes found. Try another search.</div>
+<p class="disclaimer">Menu note: Prices and availability must be verified with the restaurant before publication. Food photographs are illustrative stock images, not verified photos of dishes served at this branch.</p>
+</div></section>
+</section>
+
+<section class="page" id="page-story" data-view="story">
+<div class="page-hero"><div class="container"><div class="breadcrumb">Home / <span>Our Story</span></div><div class="eyebrow">A neighbourhood destination</div><h1>Inspired by<br><em>tradition.</em></h1><p>Discover the vegetarian dining experience at Shri Shankara Bhavana, Yeyyadi, Mangaluru.</p></div></div>
+<section class="section"><div class="container story-grid">
+<div class="story-photo reveal"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=90" alt="Illustrative restaurant interior" loading="lazy"></div>
+<div class="story-copy reveal"><div class="eyebrow">The experience</div><h2>Rooted in flavour.<br><em>Made for sharing.</em></h2>
+<p>Food is part of the moments we share, the traditions we enjoy and the memories we create.</p>
+<p>This website concept brings together menu highlights, essential visitor information and a convenient way to make enquiries about Shri Shankara Bhavana in Yeyyadi.</p>
+<p>For verified information about the restaurant's history, team and culinary traditions, contact the restaurant directly.</p>
+<div class="value-grid"><div class="value"><strong>Vegetarian</strong><span>Dining concept</span></div><div class="value"><strong>Yeyyadi</strong><span>Mangaluru, Karnataka</span></div><div class="value"><strong>Menu</strong><span>Explore sample dishes</span></div><div class="value"><strong>Visit</strong><span>Find directions online</span></div></div>
+</div></div></section>
+</section>
+
+<section class="page" id="page-gallery" data-view="gallery">
+<div class="page-hero"><div class="container"><div class="breadcrumb">Home / <span>Gallery</span></div><div class="eyebrow">A visual collection</div><h1>A little taste<br>of <em>the experience.</em></h1><p>Explore illustrative food and dining photographs. Replace these stock images with approved photographs of the actual restaurant for a final client website.</p></div></div>
+<section class="section"><div class="container"><div class="gallery-grid">
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=90" alt="Illustrative dining interior" loading="lazy"><span>The dining experience</span></div>
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=900&q=90" alt="Dosa photograph" loading="lazy"><span>South Indian favourites</span></div>
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=90" alt="Coffee photograph" loading="lazy"><span>A coffee break</span></div>
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=90" alt="Illustrative Indian meal" loading="lazy"><span>Comforting meals</span></div>
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1000&q=90" alt="Illustrative Indian snack" loading="lazy"><span>Flavours to discover</span></div>
+</div><p class="disclaimer">These are illustrative stock photographs. They do not claim to show the actual premises or dishes of Shri Shankara Bhavana.</p></div></section>
+</section>
+
+<section class="page" id="page-experience" data-view="experience">
+<div class="page-hero"><div class="container"><div class="breadcrumb">Home / <span>Experience</span></div><div class="eyebrow">Make time for a good meal</div><h1>Good food for<br><em>every occasion.</em></h1><p>Explore ways to plan a visit to Shri Shankara Bhavana in Yeyyadi.</p></div></div>
+<section class="section"><div class="container"><div class="experience-grid">
+<article class="experience-card reveal"><div class="experience-symbol">☼</div><h3>Breakfast</h3><p>Explore South Indian favourites such as dosa and other breakfast options. Confirm the current menu and serving times with the restaurant.</p></article>
+<article class="experience-card reveal"><div class="experience-symbol">◇</div><h3>Lunch &amp; Dinner</h3><p>Browse vegetarian meal ideas, rice dishes and other sample menu selections before planning your visit.</p></article>
+<article class="experience-card reveal"><div class="experience-symbol">♡</div><h3>Family Outings</h3><p>Contact the restaurant directly to ask about group visits, seating and arrangements for your occasion.</p></article>
+<article class="experience-card reveal"><div class="experience-symbol">✧</div><h3>Quick Refreshment</h3><p>Discover sample beverage choices, including filter coffee and tea, for a break during your day.</p></article>
+<article class="experience-card reveal"><div class="experience-symbol">⌖</div><h3>Find the Restaurant</h3><p>Use Google Maps to check the location and plan your route to Yeyyadi, Mangaluru.</p><a class="text-link" style="margin-top:20px" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Shri+Shankara+Bhavana%2C+Yeyyadi%2C+Mangaluru">Get directions <span>↗</span></a></article>
+<article class="experience-card reveal"><div class="experience-symbol">✉</div><h3>Ask Before You Visit</h3><p>Send an enquiry through WhatsApp to ask about menu details, opening hours or other requirements.</p><a class="text-link" style="margin-top:20px" href="#visit" data-page="visit">Contact us <span>↗</span></a></article>
+</div></div></section>
+</section>
+
+<section class="page" id="page-reviews" data-view="reviews">
+<div class="page-hero"><div class="container"><div class="breadcrumb">Home / <span>Reviews</span></div><div class="eyebrow">Guest feedback</div><h1>Experiences worth<br><em>sharing.</em></h1><p>Looking for recent feedback? Visit the restaurant's current listing to read customer reviews and verify ratings.</p></div></div>
+<section class="section"><div class="container">
+<div class="section-heading"><div><div class="eyebrow">Explore real feedback</div><h2>Hear from <em>guests.</em></h2></div><p>We don't publish invented customer testimonials. Use the links below to view external listings and current customer feedback.</p></div>
+<div class="experience-grid">
+<article class="experience-card reveal"><div class="experience-symbol">★</div><h3>Google Maps</h3><p>Check recent customer ratings, written reviews, directions and listing details.</p><a class="text-link" style="margin-top:20px" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Shri+Shankara+Bhavana+Yeyyadi+Mangaluru">View listing <span>↗</span></a></article>
+<article class="experience-card reveal"><div class="experience-symbol">✧</div><h3>Restaurant Guru</h3><p>Explore available restaurant information, photos and customer feedback.</p><a class="text-link" style="margin-top:20px" target="_blank" rel="noopener" href="https://restaurant-guru.in/Shri-Shankara-Bhavana-Mangaluru">Explore listing <span>↗</span></a></article>
+<article class="experience-card reveal"><div class="experience-symbol">▶</div><h3>Video &amp; Photos</h3><p>Find available videos and visual references for Shri Shankara Bhavana in Yeyyadi.</p><a class="text-link" style="margin-top:20px" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=VPYstN4EtFk">Watch video <span>↗</span></a></article>
+</div>
+<p class="review-note">External websites control their own reviews, ratings and content. No customer reviews or ratings are fabricated on this page.</p>
+</div></section>
+</section>
+
+<section class="page" id="page-visit" data-view="visit">
+<div class="page-hero"><div class="container"><div class="breadcrumb">Home / <span>Visit Us</span></div><div class="eyebrow">We are in Yeyyadi</div><h1>Plan your<br><em>visit.</em></h1><p>Find directions, check the location and contact the restaurant before travelling.</p></div></div>
+<section class="section"><div class="container">
+<div class="visit-grid">
+<div class="contact-panel reveal"><div class="eyebrow">Find us</div><h2>Let's get<br>you here.</h2><p>Use the contact details and map below to plan your visit to Shri Shankara Bhavana.</p>
+<div class="contact-row"><div class="contact-icon">⌖</div><div><strong>Address</strong><span>Vistaar Commercial Complex, Yeyyadi, Mangaluru, Karnataka 575008</span></div></div>
+<div class="contact-row"><div class="contact-icon">☎</div><div><strong>Phone</strong><span><a href="tel:+918277515000">+91 82775 15000</a></span></div></div>
+<div class="contact-row"><div class="contact-icon">◷</div><div><strong>Hours</strong><span>Listed hours: 7:00 AM – 10:30 PM. Please verify current hours.</span></div></div>
+<a class="btn btn-gold" style="width:100%;margin-top:25px" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Shri+Shankara+Bhavana%2C+Yeyyadi%2C+Mangaluru">Get Directions ↗</a>
+<a class="btn btn-outline" style="width:100%;margin-top:10px" href="tel:+918277515000">Call Restaurant</a>
+</div>
+<div class="reveal"><iframe class="map-frame" title="Map to Shri Shankara Bhavana in Yeyyadi, Mangaluru" loading="lazy" src="https://maps.google.com/maps?q=Shri%20Shankara%20Bhavana%20Yeyyadi%20Mangaluru&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe></div>
+</div>
+<div class="visit-facts"><div class="visit-fact"><strong>Pure Vegetarian</strong><span>Restaurant concept</span></div><div class="visit-fact"><strong>Yeyyadi</strong><span>Mangaluru, Karnataka</span></div><div class="visit-fact"><strong>Call Ahead</strong><span>Confirm current details</span></div></div>
+</div></section>
+</section>
+
+<section class="page" id="page-enquiry" data-view="enquiry">
+<div class="page-hero"><div class="container"><div class="breadcrumb">Home / <span>Enquiry</span></div><div class="eyebrow">Your request, in one place</div><h1>Let's start<br><em>a conversation.</em></h1><p>Add dishes to your basket and prepare a WhatsApp enquiry. The restaurant must confirm availability and final details.</p></div></div>
+<section class="section"><div class="container enquiry-grid">
+<form class="form-panel" id="enquiryForm"><div class="eyebrow">Send an enquiry</div><h2>How can we help?</h2><p>Fill in your details. Your message will open in WhatsApp for you to review and send.</p>
+<div class="field"><label for="customerName">Your name *</label><input id="customerName" name="name" required maxlength="80" placeholder="Enter your name"></div>
+<div class="field"><label for="customerPhone">Your phone number *</label><input id="customerPhone" name="phone" required type="tel" maxlength="20" placeholder="Enter your phone number"></div>
+<div class="field"><label for="enquiryType">Enquiry type</label><select id="enquiryType" name="type"><option>Menu and availability</option><option>Takeaway enquiry</option><option>Family gathering</option><option>Opening hours</option><option>General enquiry</option></select></div>
+<div class="field"><label for="customerMessage">Additional details</label><textarea id="customerMessage" name="message" maxlength="500" placeholder="Tell us what you would like to know..."></textarea></div>
+<button class="btn btn-dark" type="submit" style="width:100%;margin-top:22px">Prepare WhatsApp Message ↗</button><p class="disclaimer">The restaurant must confirm availability and final details. No online payment is collected here.</p>
+</form>
+<div class="basket-panel"><div class="eyebrow">Your selection</div><h2>Basket summary</h2><p>Add menu items to your basket. Your selection can be included in your enquiry.</p>
+<div class="basket-items" id="enquiryBasket"></div><div class="basket-total"><span>Estimated subtotal</span><span id="enquiryTotal">₹0</span></div>
+<p class="basket-hint">Prices are illustrative examples only. This basket is not a confirmed order.</p>
+<button class="btn btn-gold" id="clearBasket" type="button" style="width:100%;margin-top:20px">Clear Selection</button>
+<a class="text-link" href="#menu" data-page="menu" style="margin-top:25px">Continue exploring the menu <span>↗</span></a>
+</div></div></section>
+</section>
+</main>
+
+<footer><div class="container"><div class="footer-grid">
+<div class="footer-brand"><a class="brand" href="#home" data-page="home"><div class="brand-emblem"><img src="./image.png" alt="Shri Shankara Bhavana logo"></div><div><div class="brand-name">Shri Shankara Bhavana</div><div class="brand-caption">ಶ್ರೀ ಶಂಕರ ಭವನ</div></div></a><p>A vegetarian dining destination in Yeyyadi, Mangaluru. Explore menu highlights, plan a visit and find directions.</p></div>
+<div class="footer-col"><h4>Explore</h4><div class="footer-links"><a href="#home" data-page="home">Home</a><a href="#menu" data-page="menu">Our Menu</a><a href="#story" data-page="story">Our Story</a><a href="#gallery" data-page="gallery">Gallery</a></div></div>
+<div class="footer-col"><h4>Discover</h4><div class="footer-links"><a href="#experience" data-page="experience">Experience</a><a href="#reviews" data-page="reviews">Guest Reviews</a><a href="#visit" data-page="visit">Visit Us</a><a href="#enquiry" data-page="enquiry">Send an Enquiry</a></div></div>
+<div class="footer-col"><h4>Find us</h4><div class="footer-links"><span>Yeyyadi, Mangaluru</span><a href="tel:+918277515000">+91 82775 15000</a><span>Daily · 7 AM – 10:30 PM*</span><a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Shri+Shankara+Bhavana%2C+Yeyyadi%2C+Mangaluru">Google Maps ↗</a></div></div>
+</div><div class="footer-bottom"><span>© <span id="year"></span> Shri Shankara Bhavana · Website concept</span><span>Designed with care · <a href="#home" data-page="home">Back to Home ↑</a></span></div></div></footer>
+<div class="mobile-bottom"><button data-page="home"><b>⌂</b>Home</button><button data-page="menu"><b>☷</b>Menu</button><button data-page="visit"><b>⌖</b>Location</button><button data-page="enquiry"><b>✉</b>Enquiry</button></div>
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer" aria-label="Your basket" aria-hidden="true">
+<div class="drawer-head"><div><div class="eyebrow">Your selection</div><h3>Your basket</h3></div><button class="close-drawer" id="closeCart" aria-label="Close basket">×</button></div>
+<div class="drawer-items" id="drawerItems"></div>
+<div class="drawer-footer"><div class="basket-total"><span>Estimated subtotal</span><span id="drawerTotal">₹0</span></div><button class="btn btn-dark" id="checkoutButton" style="width:100%;margin-top:18px">Continue to Enquiry ↗</button><p class="disclaimer">Demo basket only. No payment is collected and no order is submitted automatically.</p></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script>
+"use strict";
+
+const CONFIG = {
+    phone: "918277515000",
+    address: "Vistaar Commercial Complex, Yeyyadi, Mangaluru, Karnataka 575008",
+    maps: "https://www.google.com/maps/dir/?api=1&destination=Shri+Shankara+Bhavana%2C+Yeyyadi%2C+Mangaluru"
+};
+
+/* Menu items: adjust imageHeight to change each food image's display height. */
+const dishes = [
+{id:1,name:"Mysore Masala Dosa",category:"South Indian",price:100,tag:"Popular",desc:"A South Indian favourite.",image:"Mysore masala dosa.jpg",imageWidth:"100%",imageHeight:"220px"},
+{id:2,name:"Plain Dosa",category:"South Indian",price:60,tag:"Classic",desc:"A simple, crisp dosa.",image:"plain dosa.webp",imageWidth:"100%",imageHeight:"190px"},
+{id:3,name:"Rava Dosa",category:"South Indian",price:90,tag:"Crispy",desc:"A crisp dosa-style favourite.",image:"rava dosa.webp",imageWidth:"100%",imageHeight:"210px"},
+{id:4,name:"Neer Dosa",category:"South Indian",price:70,tag:"Coastal",desc:"A delicate coastal-style dosa.",image:"neer-dosa.webp",imageWidth:"100%",imageHeight:"200px"},
+{id:5,name:"Masala Dosa",category:"South Indian",price:80,tag:"Classic",desc:"A dosa with a savoury filling.",image:"https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=900&q=90",imageWidth:"100%",imageHeight:"220px"},
+{id:6,name:"Idli Sambar",category:"South Indian",price:55,tag:"Breakfast",desc:"Soft idlis served with sambar.",image:"images.jpg",imageHeight:"180px"},
+{id:7,name:"Medu Vada",category:"South Indian",price:60,tag:"Snack",desc:"A savoury South Indian snack.",image:"medu vada.jpg",imageWidth:"100%",imageHeight:"195px"},
+{id:8,name:"South Indian Plate Meal",category:"Meals",price:160,tag:"Meal",desc:"A sample vegetarian meal option.",image:"South indian meal.jpg",imageWidth:"100%",imageHeight:"240px"},
+{id:9,name:"Veg Biriyani",category:"Rice & Biryani",price:150,tag:"Rice",desc:"A fragrant vegetarian rice dish.",image:"veg biriyani.jpg",imageWidth:"100%",imageHeight:"230px"},
+{id:10,name:"Babycorn Manchurian",category:"Starters",price:130,tag:"Starter",desc:"A vegetarian Indo-Chinese starter.",image:"Baby-Corn-Manchurian-3.jpg",imageWidth:"100%",imageHeight:"205px"},
+{id:11,name:"Tomato Shorba Soup",category:"Soups",price:90,tag:"Soup",desc:"A warming tomato soup option.",image:"soup.jpg",imageWidth:"100%",imageHeight:"185px"},
+{id:12,name:"Filter Coffee",category:"Beverages",price:35,tag:"Beverage",desc:"A classic coffee break.",image:"coffee.webp",imageWidth:"100%",imageHeight:"170px"},
+{id:13,name:"Masala Tea",category:"Beverages",price:25,tag:"Beverage",desc:"A comforting cup of tea.",image:"masala-tea.webp",imageWidth:"100%",imageHeight:"170px"},
+{id:14,name:"Banana Podi",category:"Starters",price:70,tag:"Snack",desc:"A banana-based snack option.",image:"banana podi.jpg",imageWidth:"100%",imageHeight:"195px"},
+{id:15,name:"Fresh Fruit Juice",category:"Juices & Shakes",price:70,tag:"Fresh",desc:"A refreshing fruit drink.",image:"https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=90",imageWidth:"100%",imageHeight:"180px"},
+{id:16,name:"Fruit Shake",category:"Juices & Shakes",price:100,tag:"Shake",desc:"A cool, blended fruit drink.",image:"fruit shake.jpg",imageWidth:"100%",imageHeight:"190px"},
+{id:17,name:"Veg Fried Rice",category:"Rice & Biryani",price:130,tag:"Rice",desc:"A vegetarian fried rice option.",image:"fried-rice.jpg",imageWidth:"100%",imageHeight:"220px"},
+{id:18,name:"Veg Noodles",category:"Chinese",price:130,tag:"Chinese",desc:"A vegetarian noodle dish.",image:"Veg-Hakka-Noodles.jpg",imageWidth:"100%",imageHeight:"210px"}
+];
+
+const categories = [
+    "All", "South Indian", "Meals", "Starters", "Soups",
+    "Chinese", "Rice & Biryani", "Beverages", "Juices & Shakes"
+];
+
+let activeCategory = "All";
+let basket = {};
+let toastTimer;
+
+const $ = id => document.getElementById(id);
+const money = value => "₹" + Number(value).toLocaleString("en-IN");
+
+function showPage(page, updateHash = true) {
+    const valid = ["home","menu","story","gallery","experience","reviews","visit","enquiry"];
+
+    if (!valid.includes(page)) page = "home";
+
+    document.querySelectorAll(".page").forEach(el => {
+        el.classList.toggle("active", el.dataset.view === page);
+    });
+
+    document.querySelectorAll("[data-page]").forEach(el => {
+        if (el.closest(".nav-links")) {
+            el.classList.toggle("active", el.dataset.page === page);
+        }
+    });
+
+    $("navLinks").classList.remove("open");
+    $("menuToggle").setAttribute("aria-expanded", "false");
+    document.body.classList.remove("lock");
+
+    if (updateHash) history.pushState({page}, "", "#" + page);
+
+    window.scrollTo({top: 0, behavior: "smooth"});
+    renderBasket();
+    setTimeout(initReveals, 100);
+}
+
+document.addEventListener("click", event => {
+    const link = event.target.closest("[data-page]");
+    if (!link) return;
+
+    event.preventDefault();
+    showPage(link.dataset.page);
+});
+
+window.addEventListener("popstate", () => {
+    showPage(location.hash.replace("#", "") || "home", false);
+});
+
+$("year").textContent = new Date().getFullYear();
+
+function dishCard(d) {
+    return `<article class="food-card">
+        <div class="food-photo" style="width:${d.imageWidth || "100%"};height:${d.imageHeight || "220px"}">
+            <img src="${d.image}" alt="${d.name}" loading="lazy"
+            style="object-fit:contain;width:100%;height:100%;background:#ded5c5"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85'">
+            <span class="food-tag">${d.tag}</span>
+        </div>
+        <div class="food-content">
+            <h3>${d.name}</h3>
+            <p>${d.desc}</p>
+            <div class="food-bottom">
+                <span class="food-price">${money(d.price)} <span style="font-size:9px;font-weight:400;color:#858b81"></span></span>
+                <button class="add-button" data-add="${d.id}" aria-label="Add ${d.name} to basket">+</button>
+            </div>
+        </div>
+    </article>`;
+}
+
+$("featuredGrid").innerHTML = dishes.slice(0, 4).map(dishCard).join("");
+
+function renderFilters() {
+    $("filters").innerHTML = categories.map(cat =>
+        `<button type="button" class="filter ${cat === activeCategory ? "active" : ""}" data-filter="${cat}">${cat}</button>`
+    ).join("");
+}
+
+function renderMenu() {
+    const query = $("menuSearch").value.trim().toLowerCase();
+
+    const filtered = dishes.filter(d =>
+        (activeCategory === "All" || d.category === activeCategory) &&
+        (
+            d.name.toLowerCase().includes(query) ||
+            d.category.toLowerCase().includes(query) ||
+            d.desc.toLowerCase().includes(query)
+        )
+    );
+
+    $("menuGrid").innerHTML = filtered.map(dishCard).join("");
+    $("noResults").style.display = filtered.length ? "none" : "block";
+}
+
+renderFilters();
+renderMenu();
+
+$("filters").addEventListener("click", event => {
+    const btn = event.target.closest("[data-filter]");
+    if (!btn) return;
+
+    activeCategory = btn.dataset.filter;
+    renderFilters();
+    renderMenu();
+});
+
+$("menuSearch").addEventListener("input", renderMenu);
+
+function basketCount() {
+    return Object.values(basket).reduce((sum, item) => sum + item.qty, 0);
+}
+
+function basketTotal() {
+    return Object.values(basket).reduce((sum, item) => sum + item.price * item.qty, 0);
+}
+
+function addItem(id) {
+    const dish = dishes.find(d => d.id === Number(id));
+    if (!dish) return;
+
+    if (!basket[dish.id]) basket[dish.id] = {...dish, qty: 0};
+
+    basket[dish.id].qty++;
+    renderBasket();
+    showToast(dish.name + " added to your selection");
+}
+
+function removeItem(id) {
+    delete basket[id];
+    renderBasket();
+}
+
+function renderBasket() {
+    const items = Object.values(basket);
+
+    const content = items.length
+        ? items.map(item => `
+            <div class="basket-line">
+                <span>${item.name} × ${item.qty}</span>
+                <span>${money(item.price * item.qty)}
+                    <button type="button" data-remove="${item.id}">Remove</button>
+                </span>
+            </div>
+        `).join("")
+        : `<div class="empty-basket">Your selection is empty.<br>Add dishes from the menu to begin.</div>`;
+
+    $("bagCount").textContent = basketCount();
+    $("drawerItems").innerHTML = content;
+    $("enquiryBasket").innerHTML = content;
+    $("drawerTotal").textContent = money(basketTotal());
+    $("enquiryTotal").textContent = money(basketTotal());
+}
+
+document.addEventListener("click", event => {
+    const add = event.target.closest("[data-add]");
+    const remove = event.target.closest("[data-remove]");
+
+    if (add) addItem(add.dataset.add);
+    if (remove) removeItem(remove.dataset.remove);
+});
+
+$("clearBasket").addEventListener("click", () => {
+    basket = {};
+    renderBasket();
+    showToast("Your selection has been cleared");
+});
+
+$("menuToggle").addEventListener("click", () => {
+    const nav = $("navLinks");
+    const open = !nav.classList.contains("open");
+
+    nav.classList.toggle("open", open);
+    $("menuToggle").setAttribute("aria-expanded", String(open));
+    document.body.classList.toggle("lock", open);
+});
+
+window.addEventListener("resize", () => {
+    if (window.innerWidth > 1000) {
+        $("navLinks").classList.remove("open");
+        $("menuToggle").setAttribute("aria-expanded", "false");
+        document.body.classList.remove("lock");
+    }
+});
+
+const drawer = $("drawer");
+const backdrop = $("backdrop");
+
+function openDrawer() {
+    drawer.classList.add("open");
+    backdrop.classList.add("open");
+    drawer.setAttribute("aria-hidden", "false");
+    document.body.classList.add("lock");
+}
+
+function closeDrawer() {
+    drawer.classList.remove("open");
+    backdrop.classList.remove("open");
+    drawer.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("lock");
+}
+
+$("openCart").addEventListener("click", openDrawer);
+$("closeCart").addEventListener("click", closeDrawer);
+backdrop.addEventListener("click", closeDrawer);
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        closeDrawer();
+        $("navLinks").classList.remove("open");
+    }
+});
+
+$("checkoutButton").addEventListener("click", () => {
+    closeDrawer();
+    showPage("enquiry");
+});
+
+$("enquiryForm").addEventListener("submit", event => {
+    event.preventDefault();
+
+    const name = $("customerName").value.trim();
+    const phone = $("customerPhone").value.trim();
+    const type = $("enquiryType").value;
+    const message = $("customerMessage").value.trim();
+
+    if (!name || !phone) {
+        showToast("Please enter your name and phone number.");
+        return;
+    }
+
+    const selected = Object.values(basket);
+
+    const selection = selected.length
+        ? selected.map(item =>
+            `• ${item.name} × ${item.qty} — ${money(item.price * item.qty)}`
+        ).join("\n")
+        : "No dishes selected yet.";
+
+    const textMessage = [
+        "Hello Shri Shankara Bhavana, Yeyyadi.",
+        "",
+        "I would like to make an enquiry.",
+        `Name: ${name}`,
+        `Contact number: ${phone}`,
+        `Enquiry: ${type}`,
+        "",
+        "My selection (illustrative prices):",
+        selection,
+        `Illustrative subtotal: ${money(basketTotal())}`,
+        "",
+        `Additional details: ${message || "Please share more information."}`,
+        "",
+        "Please confirm actual availability and prices. This is an enquiry, not a confirmed order."
+    ].join("\n");
+
+    window.open(
+        `https://wa.me/${CONFIG.phone}?text=${encodeURIComponent(textMessage)}`,
+        "_blank",
+        "noopener,noreferrer"
+    );
+});
+
+function showToast(message) {
+    const toast = $("toast");
+
+    toast.textContent = message;
+    toast.classList.add("show");
+
+    clearTimeout(toastTimer);
+
+    toastTimer = setTimeout(() => {
+        toast.classList.remove("show");
+    }, 2400);
+}
+
+let revealObserver;
+
+function initReveals() {
+    if (revealObserver) revealObserver.disconnect();
+
+    const activePage = document.querySelector(".page.active");
+    if (!activePage) return;
+
+    const elements = activePage.querySelectorAll(".reveal");
+
+    if (!("IntersectionObserver" in window)) {
+        elements.forEach(el => el.classList.add("visible"));
+        return;
+    }
+
+    revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    }, {threshold: 0.12});
+
+    elements.forEach(el => {
+        el.classList.remove("visible");
+        revealObserver.observe(el);
+    });
+}
+
+$("backTop").addEventListener("click", () => {
+    window.scrollTo({top: 0, behavior: "smooth"});
+});
+
+window.addEventListener("scroll", () => {
+    $("backTop").classList.toggle("show", window.scrollY > 450);
+}, {passive: true});
+
+showPage((location.hash || "#home").slice(1), false);
+renderBasket();
+</script>
+</body>
+</html>
